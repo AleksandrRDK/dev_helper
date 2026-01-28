@@ -1,0 +1,32 @@
+.codeblock {
+    position: relative;
+    pre {
+        background: var(--color-code-bg);
+        color: var(--color-code-text);
+        padding: 1rem;
+        border-radius: var(--radius);
+        overflow-x: auto;
+        font-family: 'Fira Code', monospace;
+        font-size: 0.9rem;
+        line-height: 1.5;
+        margin: 1rem 0;
+    }
+
+    .codeblock__copy {
+        position: absolute;
+        top: 0.5rem;
+        right: 0.5rem;
+        background: var(--color-bg-secondary);
+        color: var(--color-text);
+        border: none;
+        padding: 0.3rem 0.6rem;
+        font-size: 0.8rem;
+        border-radius: var(--radius);
+        cursor: pointer;
+        transition: all 0.2s ease;
+
+        &:hover {
+            background: var(--color-border);
+        }
+    }
+}

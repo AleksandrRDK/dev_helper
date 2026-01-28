@@ -1,0 +1,135 @@
+.frontend {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px 0;
+    .box {
+        position: relative;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 200px;
+        width: 200px;
+        border: 1px solid var(--color-accent-purple);
+        &__info {
+            color: aliceblue;
+            text-decoration: none;
+            position: absolute;
+            font-weight: bold;
+            top: 10px;
+            right: 15px;
+            border-radius: 100%;
+            border: #ef4444 solid 2px;
+            padding: 5px;
+            width: fit-content;
+            display: flex;
+            background-color: var(--color-border);
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+            &:hover {
+                transform: scale(1.2);
+            }
+        }
+    }
+
+    .box__frontend {
+        cursor: default;
+    }
+
+    &__wrapper {
+        width: 100%;
+        display: grid;
+        grid-template-columns: repeat(auto-fill, 200px);
+        gap: 1rem;
+        .box {
+            padding: 5px;
+            flex-direction: column;
+            align-items: center;
+            justify-content: space-around;
+        }
+    }
+}
+
+.stack {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 1rem;
+}
+
+.box__mini {
+    padding: 0.75rem;
+    border-radius: var(--radius);
+    background-color: var(--color-bg-secondary);
+    border: 1px solid var(--color-border);
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.box__title {
+    font-size: 0.9rem;
+}
+
+.box__status-btn {
+    font-size: 0.75rem;
+    padding: 0.3rem 0.5rem;
+    border-radius: 6px;
+    border: none;
+    cursor: pointer;
+    color: #000;
+}
+
+.box__mini--todo .box__status-btn {
+    background-color: #ef4444;
+}
+
+.box__mini--progress .box__status-btn {
+    background-color: #facc15;
+}
+
+.box__mini--done .box__status-btn {
+    background-color: #22c55e;
+}
+
+/* Прогресс в каждой коробке */
+.box__progress {
+    height: 6px;
+    width: 100%;
+    background-color: var(--color-border);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.box__progress-bar {
+    height: 100%;
+    background-color: var(--color-accent-green);
+    width: 0;
+    border-radius: var(--radius);
+    transition: width 0.3s ease;
+}
+
+/* Общий прогресс сверху */
+.overall-progress {
+    margin-bottom: 1rem;
+}
+
+.overall-progress__bar {
+    width: 100%;
+    height: 12px;
+    background-color: var(--color-border);
+    border-radius: var(--radius);
+    overflow: hidden;
+}
+
+.overall-progress__bar-fill {
+    height: 100%;
+    background-color: var(--color-accent-blue);
+    width: 0;
+    border-radius: var(--radius);
+    transition: width 0.3s ease;
+}

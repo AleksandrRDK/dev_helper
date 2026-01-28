@@ -1,0 +1,31 @@
+.back-button {
+    margin-top: 15px;
+    display: inline-flex;
+    align-items: center;
+    gap: 0.4rem;
+
+    padding: 0.5rem 0.9rem;
+
+    background-color: var(--color-bg-secondary);
+    color: var(--color-text);
+
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+
+    font-size: 0.9rem;
+    cursor: pointer;
+
+    transition: transform 0.2s ease, background-color 0.2s ease,
+        box-shadow 0.2s ease, color 0.2s ease;
+
+    &:hover {
+        background-color: var(--color-bg);
+        color: var(--color-accent-green);
+        transform: scale(1.05);
+        box-shadow: var(--shadow);
+    }
+
+    &:active {
+        transform: scale(0.96);
+    }
+}

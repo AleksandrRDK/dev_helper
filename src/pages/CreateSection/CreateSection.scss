@@ -1,0 +1,79 @@
+.createsection {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+    padding: 2rem 0;
+    background: var(--color-bg);
+
+    &__column {
+        background: var(--color-bg-secondary);
+        padding: 1.5rem;
+        border-radius: var(--radius);
+        box-shadow: var(--shadow);
+
+        &--vite {
+            border-left: 5px solid var(--color-accent-green);
+        }
+        &--cra {
+            border-left: 5px solid var(--color-accent-blue);
+        }
+    }
+
+    &__subsection {
+        margin-bottom: 1.5rem;
+    }
+
+    &__divider {
+        height: 2px;
+        background: var(--color-border);
+        margin: 1.5rem 0;
+    }
+
+    &__title {
+        font-size: 1.3rem;
+        margin-bottom: 1rem;
+        font-weight: 600;
+        color: var(--color-heading);
+    }
+
+    &__steps {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+
+        li {
+            margin-bottom: 0.8rem;
+            line-height: 1.6;
+
+            pre {
+                background: var(--color-code-bg);
+                color: var(--color-code-text);
+                padding: 1rem;
+                border-radius: var(--radius);
+                overflow-x: auto;
+                font-size: 0.9rem;
+                line-height: 1.5;
+                margin: 1rem 0;
+
+                code {
+                    font-family: 'Fira Code', 'Consolas', monospace;
+                }
+            }
+        }
+    }
+
+    &__step-label {
+        font-weight: 600;
+        color: var(--color-accent-green);
+
+        .createsection__column--cra & {
+            color: var(--color-accent-blue);
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .createsection {
+        grid-template-columns: 1fr;
+    }
+}

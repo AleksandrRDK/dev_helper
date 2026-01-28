@@ -1,0 +1,30 @@
+.header {
+    background-color: #1c1c1c;
+    border-bottom: 2px solid var(--color-border);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.6);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    &__wrapper {
+        padding: 20px 0;
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap: 10px;
+    }
+    &__title {
+        color: var(--color-heading);
+        font-size: 2rem;
+        font-weight: 700;
+        margin: 0;
+        letter-spacing: 2px;
+        text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.5);
+    }
+    &__hr {
+        padding: 0;
+        height: 5px;
+        width: 100%;
+        border: none;
+        background-color: var(--color-accent-blue);
+    }
+}
